@@ -23,7 +23,7 @@ Simple version bump by Clawn and a typo fix.
 
 ## Description
 
-> ![NOTE]
+> [!NOTE]
 > As opposed to the official description, there are actually 19 traits here
 
 **shut-in**: {PAWN_nameDef} is only truly happy while in their room. {PAWN_pronoun} The longer they stay indoors the happier they are. To relieve stress, {PAWN_pronoun} will hide in their room if their mood is low. {PAWN_pronoun} will only have mental breaks related to their room.
