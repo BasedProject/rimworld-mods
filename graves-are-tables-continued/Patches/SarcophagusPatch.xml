@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="Sarcophagus"]/comps</xpath>
+		<value>
+			<li> <compClass>CompGatherSpot</compClass></li>
+		</value>
+	</Operation>
+	
+		<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="Sarcophagus"]</xpath>
+		<value>
+			<socialPropernessMatters>true</socialPropernessMatters>
+		</value>
+	</Operation>
+	
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="Sarcophagus"]</xpath>
+		<value>
+			<surfaceType>Eat</surfaceType>
+		</value>
+	</Operation>
+	
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="Sarcophagus"]</xpath>
+		<value>
+			<minifiedDef>MinifiedThing</minifiedDef>
+		</value>
+	</Operation>
+	
+	
+
+	
+	
+</Patch>
