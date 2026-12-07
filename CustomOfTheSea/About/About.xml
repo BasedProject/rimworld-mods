@@ -3,8 +3,17 @@
   <name>Custom Of The Sea</name>
   <author>Anon</author>
   <packageId>local.corpsemeat</packageId>
-  <description>Colonists butcher into enough meat to save you from starvation. Recommended for playthroughs in extre environments.</description>
+  <description>Colonists butcher into enough meat to save you from starvation. Recommended for playthroughs in extreme environments. Requires Harmony.</description>
   <supportedVersions>
     <li>1.6</li>
   </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+  </loadAfter>
 </ModMetaData>
